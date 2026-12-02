@@ -33,7 +33,7 @@
 		"emoji-toolkit": "^7.0.1",
 		"eventemitter3": "^5.0.4",
 		"mem": "^8.1.1",
-		"moleculer": "^0.14.35",
+		"moleculer": "^0.14.36",
 		"moment-timezone": "^0.5.48",
 		"mongo-message-queue": "^1.1.0",
 		"mongodb": "6.16.0",
